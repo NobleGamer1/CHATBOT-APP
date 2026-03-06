@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echo</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h3><a href="/"><img src="images/logo.png" alt="Echo Logo" width="100px" height="auto">Echo</a></h3>
+            </div>
+            <p>Already have an account? <a href="login.html">Login</a></p>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <section class="landing-layout">
+            <div class="left-content">
+                <div class="hero-text">
+                    <h1>Welcome to Echo</h1>
+                    <p>Echo is an AI-powered chat application! Where you can chat with our intelligent AI assistant and get help with your questions.</p>
+                </div>
+
+                <div class="hero-image">
+                    <!-- Hero image would go here -->
+                </div>
+
+                <div class="features">
+                    <div class="feature">
+                        <h3><i class="fa-solid fa-bolt-lightning"></i> AI-Powered Conversations</h3>
+                        <p>Engage in natural and intelligent conversations with our AI assistant, designed to understand and respond to your queries effectively.</p>
+                    </div>
+                    <div class="feature">
+                        <h3><i class="fa-solid fa-clock"></i> 24/7 Availability</h3>
+                        <p>Our AI assistant is available around the clock, ensuring you can get assistance whenever you need it, without any wait time.</p>
+                    </div>
+                    <div class="feature">
+                        <h3><i class="fa-solid fa-user"></i> Personalized Experience</h3>
+                        <p>Echo learns from your interactions to provide a personalized experience, tailoring responses to better suit your preferences and needs.</p>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="signup-section">
+                <div class="signup-card">
+                    <h2>Create Your Account</h2>
+                    
+                    <form action="/register" class="form">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" name="fullName" placeholder="e.g JohnDoe" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" name="email" placeholder="e.g johndoe@example.com" required>
+
+                        <label for="password">Password</label>
+                        <input type="password" name="password" placeholder="Enter your password" required>
+                        <p>Must be at least 8 characters long.</p>
+                        <div class="checkbox">
+                            <input type="checkbox" name="terms" id="terms" required>
+                            <label for="terms">I agree to the <a href="/terms">Terms of Service</a> and <a href="/privacy">Privacy Policy</a>.</label>
+                        </div>
+                        <button type="submit">Create Account</button>
+                    </form>
+
+                    <div class="divider">
+                        OR SIGN UP WITH
+                    </div>
+
+                    <div class="social-buttons">
+                        <button class="social-btn google">Google</button>
+                        <button class="social-btn github">Github</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+       
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Echo. All rights reserved.</p>
+        
+    </footer>
+
+
+</body>
+<script src="app.js"></script>
+</html>

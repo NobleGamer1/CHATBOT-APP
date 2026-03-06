@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echo AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="profile">
+      <img src="avatar.png" class="avatar">
+      <div>
+        <h3>Alex Johnson</h3>
+        <span>PREMIUM MEMBER</span>
+      </div>
+    </div>
+
+    <button class="new-chat">+ New Conversation</button>
+
+    <div class="recent">
+      <p class="section-title">RECENT CHATS</p>
+      <div class="chat-item active">Project Alpha Updates</div>
+      <div class="chat-item">Quarterly Budget Review</div>
+      <div class="chat-item">Design Feedback Loop</div>
+    </div>
+
+    <div class="bottom-links">
+      <p>Settings</p>
+      <p>Help Center</p>
+    </div>
+  </aside>
+
+  <!-- MAIN CHAT AREA -->
+  <main class="chat-area">
+
+    <div class="chat-header">
+      <h2>AI Assistant v2.4</h2>
+      <span class="status">● Online & Ready </span>
+    </div>
+
+    <div class="messages">
+
+      <div class="message bot">
+        Hello Alex! I've been monitoring the Project Alpha repository...
+      </div>
+
+      <div class="message user">
+        Please summarize the recent project updates...
+      </div>
+
+      <div class="message bot card">
+        <p><strong>Project Alpha:</strong></p>
+        <ul>
+          <li>Wireframes for Dashboard completed.</li>
+          <li>2 PRs waiting for design review.</li>
+          <li>New style guide assets uploaded to Figma.</li>
+        </ul>
+
+        <div class="card-buttons">
+          <button>Review pending PRs</button>
+          <button>View Figma assets</button>
+          <button>Share summary via Email</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="input-area">
+      <input type="text" placeholder="Type your message here..." />
+      <button class="send-btn">➤</button>
+    </div>
+
+  </main>
+
+</div>
+</body>
+<script src="app.js"></script>
+</html>
